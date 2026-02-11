@@ -8,5 +8,6 @@ namespace Examen_ED
 {
     internal class Nodo
     {
+
     }
 }
